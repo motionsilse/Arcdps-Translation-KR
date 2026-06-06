@@ -6,6 +6,8 @@ Guild Wars 2 arcdps 한국어 번역 파일입니다.
 
 공식 arcdps 번역 구조를 기준으로 프랑스어 번역과 중국어 번역 파일을 대조해 누락된 항목을 보강했고, 한국어 용어와 직업명을 검수해 정리했습니다.
 
+다국어 ZIP 배포본은 [Releases](https://github.com/motionsilse/Arcdps-Translation-KR/releases)에서 언어별로 받을 수 있습니다.
+
 ## 미리보기
 
 ![arcdps 한국어 번역 미리보기](assets/preview-options.png)
